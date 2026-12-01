@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.4.2] - 2026-12-01
+
+### Changed
+
+- QR Code API is no longer experimental; its existing interface and behavior are unchanged.
+  Recurring remains experimental.
+
 ## [0.4.1] - 2026-10-22
 
 ### Fixed

@@ -7,10 +7,10 @@ Client library to integrate with the swish commerce and payout api.
 * https://developer.swish.nu/documentation/getting-started/swish-commerce-api
 * https://developer.swish.nu/documentation/getting-started/swish-payout-api
 * https://developer.swish.nu/documentation/getting-started/swish-recurring-payments-api (experimental)
-* https://developer.swish.nu/documentation/getting-started/swish-qr-code (experimental)
+* https://developer.swish.nu/documentation/getting-started/swish-qr-code
 
-Recurring and QR support is experimental in 0.4.0. Contract validation and stabilization are deferred to 0.5.0;
-these interfaces may change. Commerce and Payout are not experimental.
+Recurring support remains experimental and its interface may change. QR support is stable as of 0.4.2.
+Commerce and Payout are not experimental.
 
 ## Installation
 
@@ -118,7 +118,7 @@ swish_client.update_recurring_consent_callback_url(consent.consent_id, "https://
 swish_client.delete_recurring_consent(consent.consent_id)
 ```
 
-### Example - QR Code API (experimental)
+### Example - QR Code API
 
 ```python
 # Generate a prefilled QR code (payee + amount pre-set, editable by payer).
